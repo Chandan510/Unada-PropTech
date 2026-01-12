@@ -1,5 +1,5 @@
 import React from 'react';
-// import CityscapeBackground from './CityscapeBackground';
+import CityscapeBackground from './CityscapeBackground';
 
 const Footer = () => {
     const footerLinks = {
@@ -14,7 +14,7 @@ const Footer = () => {
             <div className="relative bg-[#f5f5f7] rounded-[2rem] overflow-hidden">
 
                 {/* Architecture Background */}
-                {/* <CityscapeBackground /> */}
+                <CityscapeBackground />
 
                 {/* Subtle noise/texture overlay to mimic concrete/paper */}
                 <div className="absolute inset-0 opacity-30 bg-[url('https://grainy-gradients.vercel.app/noise.svg')] mix-blend-multiply pointer-events-none" />

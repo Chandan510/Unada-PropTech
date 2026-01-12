@@ -28,14 +28,8 @@ const CTA = () => {
     return (
         <section
             ref={sectionRef}
-            className="relative py-32 bg-slate-50 overflow-hidden flex flex-col items-center justify-center border-t border-slate-100"
+            className="relative py-32 bg-white overflow-hidden flex flex-col items-center justify-center border-t border-slate-100"
         >
-            {/* 1. Subtle Background Animation & Ambient Element */}
-            <div className="absolute inset-0 bg-[radial-gradient(circle_at_50%_50%,rgba(200,220,255,0.1),transparent_70%)] opacity-50 pointer-events-none" />
-            <div className="absolute inset-0 bg-[linear-gradient(to_right,#f1f5f9_1px,transparent_1px),linear-gradient(to_bottom,#f1f5f9_1px,transparent_1px)] bg-[size:4rem_4rem] [mask-image:radial-gradient(ellipse_60%_50%_at_50%_0%,#000_70%,transparent_100%)] opacity-20 pointer-events-none" />
-
-            {/* Large faint circle gradient */}
-            <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-blue-100/20 rounded-full blur-[100px] pointer-events-none" />
 
             <div className="relative z-10 max-w-4xl mx-auto px-6 text-center">
 

@@ -13,12 +13,20 @@ function App() {
     <div className="font-sans text-slate-900 bg-white selection:bg-slate-900 selection:text-white">
       <Navbar />
       <Hero />
-      <ProductOverview />
+      <section id="products">
+        <ProductOverview />
+      </section>
       <ClientMarquee />
-      <KeyBenefits />
-      <Experience />
+      <section id="benefits">
+        <KeyBenefits />
+      </section>
+      <section id="experience">
+        <Experience />
+      </section>
       {/* <Features /> */}
-      <CTA />
+      <section id="contact">
+        <CTA />
+      </section>
       <Footer />
     </div>
   )
