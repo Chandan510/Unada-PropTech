@@ -6,7 +6,7 @@ const Hero = () => {
             {/* Hero Image & Headline Container */}
             <div className="relative w-full h-[75vh] rounded-[1.5rem] overflow-hidden group">
                 <img
-                    src="/hero-new.jpg"
+                    src="/hero-new.webp"
                     alt="Modern Architecture"
                     className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-102"
                 />
@@ -18,7 +18,7 @@ const Hero = () => {
                         <span className="text-slate-200">reimagined.</span>
                     </h1>
                     <p className="text-lg md:text-xl text-slate-100 font-light max-w-lg mb-8 backdrop-blur-sm bg-white/10 p-4 rounded-xl border border-white/10">
-                        Unada brings intelligence and simplicity to your real estate portfolio. Experience the power of a truly connected platform.
+                        UrbanX brings intelligence and simplicity to your real estate portfolio. Experience the power of a truly connected platform.
                     </p>
                 </div>
             </div>

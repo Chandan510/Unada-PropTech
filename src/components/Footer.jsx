@@ -25,7 +25,7 @@ const Footer = () => {
                     {/* Top Disclaimer / Breadcrumb area */}
                     <div className="border-b border-slate-300/50 pb-6 mb-10 flex flex-col md:flex-row justify-between items-start md:items-center gap-4">
                         <p>
-                            <span className="font-semibold text-slate-700">Unada AI</span> &gt; Enterprise Real Estate Platform
+                            <span className="font-semibold text-slate-700">UrbanX AI</span> &gt; Enterprise Real Estate Platform
                         </p>
                         {/* Optional Tagline or Icon */}
                         <div className="flex items-center gap-2 opacity-50">
@@ -59,7 +59,7 @@ const Footer = () => {
                     <div className="pt-6 border-t border-slate-300/50 flex flex-col md:flex-row justify-between items-center gap-4">
 
                         <div className="flex flex-col md:flex-row gap-2 md:gap-8 items-center text-center md:text-left">
-                            <p>Copyright © {new Date().getFullYear()} Unada Inc. All rights reserved.</p>
+                            <p>Copyright © {new Date().getFullYear()} UrbanX Inc. All rights reserved.</p>
                             <div className="flex gap-4 md:pl-4 md:border-l border-slate-300/50">
                                 <a href="#" className="hover:text-slate-800 hover:underline">Privacy Policy</a>
                                 <a href="#" className="hover:text-slate-800 hover:underline">Terms of Use</a>
@@ -68,7 +68,7 @@ const Footer = () => {
                         </div>
 
                         <div className="flex gap-2 text-slate-400 font-medium hover:text-slate-700 cursor-pointer transition-colors">
-                            <span>United States</span>
+                            <a href='http://chandansuthar.me/'>Desgined and developed by Chandan Suthar</a>
                         </div>
 
                     </div>

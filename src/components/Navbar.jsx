@@ -50,7 +50,7 @@ const Navbar = () => {
                 {/* Logo */}
                 <div className="flex items-center">
                     <a href="#" onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })} className="text-xl font-bold tracking-tight text-slate-900">
-                        Unada
+                        UrbanX
                     </a>
                 </div>
 
